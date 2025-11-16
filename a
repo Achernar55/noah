@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nabil — Public Text</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0f172a;color:#e2e8f0;display:flex;justify-content:center;padding:32px}
+    .wrap{width:100%;max-width:760px;background:#0b1324;padding:28px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,0.4)}
+    h1{margin-top:0;font-size:26px;color:#7dd3fc}
+    .content{white-space:pre-wrap;line-height:1.6;font-size:16px}
+    .note{margin-top:22px;font-size:13px;color:#94a3b8;opacity:0.8}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Nabil — Public Text</h1>
+    <div class="content" id="text-content">
+Masukkan teks Anda di sini.
+Update teks ini dengan mengedit file "index.html" di GitHub.
+    </div>
+    <div class="note">
+      Halaman ini dibuat untuk GitHub Pages. Semua orang yang punya link dapat membaca teks ini.
+    </div>
+  </div>
+</body>
+</html>
